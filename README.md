@@ -1,11 +1,22 @@
 # ИИ Атлас
 
+[![Build APK](https://github.com/vladimirgorodok/ai-atlas/actions/workflows/build-apk.yml/badge.svg)](https://github.com/vladimirgorodok/ai-atlas/actions/workflows/build-apk.yml)
+
 Каталог ИИ-инструментов для работы, учёбы и творчества.
 
 ## Что это
 
 Автономное приложение без привязки к внешним платформам и аккаунтам.
 Android-сборка (Capacitor) включает интерфейс внутрь APK.
+
+## Установка (Android)
+
+Готовый APK — на странице релиза:
+
+**[Скачать ИИ Атлас APK](https://github.com/vladimirgorodok/ai-atlas/releases/latest/download/ai-atlas.apk)** · [все релизы](https://github.com/vladimirgorodok/ai-atlas/releases)
+
+APK собирается автоматически в GitHub Actions при каждом изменении
+(workflow `build-apk.yml`) и прикладывается к релизу по тегу `v*`.
 
 ## Возможности
 
