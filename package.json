@@ -6,7 +6,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "android": "bash android/build-apk.sh \"ИИ Атлас\" ru.aiatlas.app \"#6b4ce6\""
+    "android": "bash android/build-apk.sh \"ИИ Атлас\" ru.aiatlas.app \"#6b4ce6\" lumen-ai-atlas"
   },
   "dependencies": {
     "@hookform/resolvers": "3.10.0",
